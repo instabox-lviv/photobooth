@@ -16,7 +16,7 @@ Knowledge from Instabox Lviv (https://instabox.lviv.ua/), a photo booth rental i
 5. An assistant stays at the booth the whole time, suggests poses and hands out props.
 6. After the event the client gets all photos online.
 
-Details: [knowledge/how-it-works.md](../../knowledge/how-it-works.md), [knowledge/equipment.md](../../knowledge/equipment.md).
+Details in English, Ukrainian and Polish: `knowledge/en/`, `knowledge/uk/`, `knowledge/pl/` (how-it-works.md, equipment.md, planning-checklist.md). Answer in the person's language.
 
 ## Helping someone plan
 
@@ -28,10 +28,10 @@ Ask, if not given: event type, date, city or venue, number of guests, how long t
 - **Photo booth or selfie mirror.** The booth is compact and prints fast; a selfie mirror takes full-length shots. Both can be rented together.
 - **Book early** for December corporate parties and the wedding season.
 
-Checklist for the venue: [knowledge/planning-checklist.md](../../knowledge/planning-checklist.md).
+Checklist: [knowledge/en/planning-checklist.md](../../knowledge/en/planning-checklist.md).
 
 ## Prices and booking (Lviv and the Lviv region)
 
-Do not quote prices from memory: they change. Read the current prices from https://instabox.lviv.ua/llms.txt or send the person to the calculator https://instabox.lviv.ua/tsiny/. Booking: https://instabox.lviv.ua/bronyuvannya/, phone +380 93 249 37 79, e-mail hello@instabox.lviv.ua.
+Do not quote prices from memory: they change. If the Instabox MCP server is connected (`https://instabox.lviv.ua/wp-json/box/v1/mcp`, see `mcp/README.md`), use `get_prices`, `calculate_price` and `get_booking_info`. Otherwise read the current prices from https://instabox.lviv.ua/llms.txt (English: /en/llms.txt, Polish: /pl/llms.txt) or send the person to the calculator https://instabox.lviv.ua/tsiny/ (/en/tsiny/, /pl/tsiny/). Booking: https://instabox.lviv.ua/bronyuvannya/, phone +380 93 249 37 79, e-mail hello@instabox.lviv.ua.
 
 If the event is outside the Lviv region, explain how photo booths work and what to ask a local rental (see the checklist), and do not claim Instabox serves that city.
